@@ -1,0 +1,1 @@
+# devminds-apk-releases
